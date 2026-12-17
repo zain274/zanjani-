@@ -13,7 +13,7 @@ from agents import Agent, Runner, OpenAIChatCompletionsModel, function_tool
 
 load_dotenv()
 
-ASTROLOGER_NUMBER = os.getenv("ASTROLOGER_NUMBER", "+923004666647")
+ASTROLOGER_NUMBER = os.getenv("ASTROLOGER_NUMBER", "+923009483758")
 
 # Gemini Client via OpenAI SDK Compatibility (Uses GEMINI_API_KEY)
 gemini_client = AsyncOpenAI(
